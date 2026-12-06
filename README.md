@@ -276,8 +276,15 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
 <br/><br/>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=nitin-code6&theme=tokyonight&hide_border=true&border_radius=8)](https://git.io/streak-stats)
-&nbsp;
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nitin-code6&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8&count_private=true&cache_seconds=7200)](https://github.com/anuraghazra/github-readme-stats)
+
+<br/><br/>
+
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Nitin Kumar Profile Details" width="100%" />
+
+<br/><br/>
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Nitin Kumar GitHub Stats" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" width="49%" />
 
 </div>
 
