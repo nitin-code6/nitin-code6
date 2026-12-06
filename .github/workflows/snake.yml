@@ -2,8 +2,8 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    # Run every 12 hours
-    - cron: "0 */12 * * *"
+    # Auto-refresh contribution map every hour
+    - cron: "0 * * * *"
   workflow_dispatch:
   push:
     branches:

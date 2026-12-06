@@ -67,6 +67,7 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 
 | Project | What it does | Standout detail | Links |
 | :--- | :--- | :--- | :--- |
+| **CiteFlow** | Multi-tenant Hybrid RAG with citation audits | Dense + BM25 RRF fusion, LLM-as-judge `[N]` verification, IDK gate | [Code](https://github.com/nitin-code6/CiteFlow) |
 | **Rentora** | Real-time property rental & maintenance ecosystem | Double-buffered booking engine, SLA metrics, WebSocket chat | [Code](https://github.com/nitin-code6/rentora) / [Live](https://rentora231.netlify.app/) |
 | **CampusBaazar** | High-concurrency campus student marketplace | Multi-college segregation, seller approval workflow, Redis caching | [Code](https://github.com/nitin-code6/CampusBaazar) |
 | **TruckHub** | Smart freight dispatch, telematics & fleet tracking | Live GPS tracking, IoT telematics, route optimization | [Code](https://github.com/nitin-code6/TruckHub) |
@@ -275,7 +276,7 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=nitin-code6&theme=tokyonight&hide_border=true&border_radius=8)](https://git.io/streak-stats)
 &nbsp;
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nitin-code6&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nitin-code6&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8&count_private=true&cache_seconds=7200)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
 
