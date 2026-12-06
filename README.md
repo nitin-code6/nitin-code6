@@ -68,6 +68,7 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 | Project | What it does | Standout detail | Links |
 | :--- | :--- | :--- | :--- |
 | **CiteFlow** | Multi-tenant Hybrid RAG with citation audits | Dense + BM25 RRF fusion, LLM-as-judge `[N]` verification, IDK gate | [Code](https://github.com/nitin-code6/CiteFlow) |
+| **RxGuard** | Clinical medication reconciliation & conflict auditing | Append-only snapshots, drug interaction rules, MongoDB aggregations | [Code](https://github.com/nitin-code6/RxGuard) |
 | **Rentora** | Real-time property rental & maintenance ecosystem | Double-buffered booking engine, SLA metrics, WebSocket chat | [Code](https://github.com/nitin-code6/rentora) / [Live](https://rentora231.netlify.app/) |
 | **CampusBaazar** | High-concurrency campus student marketplace | Multi-college segregation, seller approval workflow, Redis caching | [Code](https://github.com/nitin-code6/CampusBaazar) |
 | **TruckHub** | Smart freight dispatch, telematics & fleet tracking | Live GPS tracking, IoT telematics, route optimization | [Code](https://github.com/nitin-code6/TruckHub) |
