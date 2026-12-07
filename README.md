@@ -68,6 +68,7 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 | Project | What it does | Standout detail | Links |
 | :--- | :--- | :--- | :--- |
 | **CiteFlow** | Multi-tenant Hybrid RAG with citation audits | Dense + BM25 RRF fusion, LLM-as-judge `[N]` verification, IDK gate | [Code](https://github.com/nitin-code6/CiteFlow) |
+| **EdgeMatch** | Privacy-first anonymous E2EE chat & matchmaking | On-device MediaPipe/face-api WASM ML, Web Crypto ECDH, Socket.IO | [Code](https://github.com/nitin-code6/EdgeMatch-) |
 | **RxGuard** | Clinical medication reconciliation & conflict auditing | Append-only snapshots, drug interaction rules, MongoDB aggregations | [Code](https://github.com/nitin-code6/RxGuard) |
 | **Rentora** | Real-time property rental & maintenance ecosystem | Double-buffered booking engine, SLA metrics, WebSocket chat | [Code](https://github.com/nitin-code6/rentora) / [Live](https://rentora231.netlify.app/) |
 | **CampusBaazar** | High-concurrency campus student marketplace | Multi-college segregation, seller approval workflow, Redis caching | [Code](https://github.com/nitin-code6/CampusBaazar) |
