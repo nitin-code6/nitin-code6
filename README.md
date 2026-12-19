@@ -67,6 +67,7 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 
 | Project | What it does | Standout detail | Links |
 | :--- | :--- | :--- | :--- |
+| **AutoApply** | AI job search, Easy Apply & recruiter outreach | 0–100 resume fit scoring, Chrome MV3 Easy Apply, Gmail reply-tracked Kanban | [Code](https://github.com/nitin-code6/AutoApply) |
 | **CiteFlow** | Multi-tenant Hybrid RAG with citation audits | Dense + BM25 RRF fusion, LLM-as-judge `[N]` verification, IDK gate | [Code](https://github.com/nitin-code6/CiteFlow) |
 | **EdgeMatch** | Privacy-first anonymous E2EE chat & matchmaking | On-device MediaPipe/face-api WASM ML, Web Crypto ECDH, Socket.IO | [Code](https://github.com/nitin-code6/EdgeMatch-) |
 | **RxGuard** | Clinical medication reconciliation & conflict auditing | Append-only snapshots, drug interaction rules, MongoDB aggregations | [Code](https://github.com/nitin-code6/RxGuard) |
