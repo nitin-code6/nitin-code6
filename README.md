@@ -55,6 +55,32 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 
 ## Featured Projects
 
+<div align="center">
+
+<a href="https://github.com/nitin-code6/codearena"><img src="./assets/project-codearena.svg?v=1" width="100%" alt="CodeArena: online judge and developer social platform. Latency 4,748 ms to 176 ms, throughput 0.2 to 56.4 req/s" /></a>
+
+<a href="https://github.com/nitin-code6/AutoApply"><img src="./assets/project-autoapply.svg?v=1" width="49%" alt="AutoApply: AI job search, Easy Apply and recruiter outreach with reply tracking" /></a>
+<a href="https://github.com/nitin-code6/CiteFlow"><img src="./assets/project-citeflow.svg?v=1" width="49%" alt="CiteFlow: Multi-tenant hybrid RAG that audits its own citations" /></a>
+<a href="https://github.com/nitin-code6/EdgeMatch-"><img src="./assets/project-edgematch.svg?v=1" width="49%" alt="EdgeMatch: Anonymous, end-to-end encrypted chat and matching with on-device ML" /></a>
+<a href="https://github.com/nitin-code6/RxGuard"><img src="./assets/project-rxguard.svg?v=1" width="49%" alt="RxGuard: Medication reconciliation and drug conflict auditing" /></a>
+<a href="https://github.com/nitin-code6/rentora"><img src="./assets/project-rentora.svg?v=1" width="49%" alt="Rentora: Real-time property rental and maintenance ecosystem" /></a>
+<a href="https://github.com/nitin-code6/CampusBaazar"><img src="./assets/project-campusbaazar.svg?v=1" width="49%" alt="CampusBaazar: Student marketplace that keeps each college separate" /></a>
+<a href="https://github.com/nitin-code6/TruckHub"><img src="./assets/project-truckhub.svg?v=1" width="49%" alt="TruckHub: Smart freight dispatch and live fleet tracking" /></a>
+<a href="https://github.com/nitin-code6/SupportDesk"><img src="./assets/project-supportdesk.svg?v=1" width="49%" alt="SupportDesk: Support triage and escalation with AI that fails over safely" /></a>
+<a href="https://github.com/nitin-code6/reelfinder-ai"><img src="./assets/project-reelfinder.svg?v=1" width="49%" alt="ReelFinder AI: Finds and ranks promo clips in microdrama screenplays" /></a>
+<a href="https://github.com/nitin-code6/BatteryLife-AI"><img src="./assets/project-batterylife.svg?v=1" width="49%" alt="BatteryLife AI: EV battery health and degradation modeling" /></a>
+<a href="https://github.com/nitin-code6/ferryflow"><img src="./assets/project-ferryflow.svg?v=1" width="49%" alt="FerryFlow: Real-time ferry booking with atomic seat locking" /></a>
+<a href="https://github.com/nitin-code6/cognivault"><img src="./assets/project-cognivault.svg?v=1" width="49%" alt="CogniVault: Question answering over PDFs with an LLM query router" /></a>
+
+**Try them live:** [Rentora](https://rentora231.netlify.app/) &nbsp;·&nbsp; [SupportDesk](https://supportdesk-frontend-ecgs.onrender.com/) &nbsp;·&nbsp; [ReelFinder AI](https://reelfinder-frontend.onrender.com/) &nbsp;·&nbsp; [FerryFlow](https://ferryflow.netlify.app/)
+
+<sub>Select a card to open its code.</sub>
+
+</div>
+
+<details>
+<summary><b>All projects as a table</b></summary>
+
 | Project | What it does | Standout detail | Links |
 | :--- | :--- | :--- | :--- |
 | **AutoApply** | AI job search, Easy Apply & recruiter outreach | 0–100 resume fit scoring, Chrome MV3 Easy Apply, Gmail reply-tracked Kanban | [Code](https://github.com/nitin-code6/AutoApply) |
@@ -70,6 +96,8 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 | **BatteryLife AI** | EV battery health and degradation modeling | LSTM-VAE with hybrid anomaly scoring, 3-tier stack | [Code](https://github.com/nitin-code6/BatteryLife-AI) |
 | **FerryFlow** | Real-time ferry booking and operations | Atomic seat locking, Redis refresh tokens, Razorpay | [Code](https://github.com/nitin-code6/ferryflow) / [Live](https://ferryflow.netlify.app/) |
 | **CogniVault** | Document Q&A over PDFs with RAG | LLM query router, pgvector retrieval, eval script | [Code](https://github.com/nitin-code6/cognivault) |
+
+</details>
 
 Detailed case studies below. Expand any project for the problem, approach, and engineering decisions.
 
