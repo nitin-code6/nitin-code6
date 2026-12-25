@@ -1,36 +1,39 @@
-name: Generate 3D Contribution City
+name: Draw Activity Section
 
 on:
   schedule:
-    # Once a day, away from the hourly summary-card job
+    # Once a day, away from the hourly jobs
     - cron: "25 18 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
     paths:
-      - ".github/workflows/profile-3d.yml"
+      - ".github/activity/**"
+      - ".github/workflows/activity.yml"
+
+concurrency:
+  group: activity-${{ github.ref }}
 
 jobs:
-  build:
+  draw:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
 
-      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+      - name: Draw the cards
+        run: python3 .github/activity/generate.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit the generated images
+      - name: Commit them if anything changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib
+          git add assets/activity
           git diff --cached --quiet && exit 0
-          git commit -m "Update 3D contribution city"
+          git commit -m "Redraw activity section"
           for i in 1 2 3; do
             git pull --rebase && git push && exit 0
             sleep 5

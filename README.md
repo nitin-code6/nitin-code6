@@ -337,9 +337,12 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-view.svg?v=1" alt="3D contribution city" width="100%" />
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/activity/city-mobile.svg"><img src="./assets/activity/city.svg" width="100%" alt="Contribution city: one building per day of the past year, taller when busier" /></picture>
 
-<br/><br/>
+<img src="./assets/activity/streak.svg" width="400" alt="Current and longest contribution streak" />
+<img src="./assets/activity/rhythm.svg" width="400" alt="Contributions by weekday over the past year" />
+<img src="./assets/activity/growth.svg" width="400" alt="Contributions month by month" />
+<img src="./assets/activity/languages.svg" width="400" alt="Languages across public repositories by code size" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/output/github-contribution-grid-snake-dark.svg">
@@ -347,18 +350,7 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
   <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/nitin-code6/nitin-code6/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-<br/><br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=nitin-code6&theme=tokyonight&hide_border=true&border_radius=8)](https://git.io/streak-stats)
-
-<br/><br/>
-
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Nitin Kumar Profile Details" width="100%" />
-
-<br/><br/>
-
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Nitin Kumar GitHub Stats" width="49%" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" width="49%" />
+<sub>Redrawn every day from live GitHub data.</sub>
 
 </div>
 
