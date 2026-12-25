@@ -220,7 +220,7 @@ How six of these work under the hood. Each starts in plain words, then goes into
 </details>
 
 <details>
-<summary><h3>CogniVault: multi-project document question answering</h3></summary>
+<summary><h3>CogniVault: document question answering</h3></summary>
 
 **In plain words.** Upload your PDFs, ask a question in normal language, and get an answer based on what they say.
 
