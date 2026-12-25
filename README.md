@@ -1,17 +1,17 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg?v=1"><img src="./assets/hero.svg?v=1" width="100%" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build backend-heavy products and AI systems that keep working when things fail." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hero-mobile.svg?v=1"><img src="./assets/hero.svg?v=1" width="100%" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build backend-heavy products and AI systems that keep working when things fail." /></picture>
 
 <a href="https://nitincode.vercel.app/"><img src="./assets/link-portfolio.svg?v=1" width="400" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/nitbit07"><img src="./assets/link-linkedin.svg?v=1" width="400" alt="LinkedIn" /></a>
 <a href="mailto:nitbit710@gmail.com"><img src="./assets/link-email.svg?v=1" width="400" alt="Email" /></a>
 <a href="https://x.com/Nitin_5432"><img src="./assets/link-x.svg?v=1" width="400" alt="X" /></a>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/dashboard-mobile.svg?v=1"><img src="./assets/dashboard.svg?v=1" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved" /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=1"><img src="./assets/dashboard.svg?v=1" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved" /></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/about-mobile.svg?v=1"><img src="./assets/about.svg?v=2" width="100%" alt="What I build: backend and distributed systems, applied AI, engineering fundamentals. Outside coding: chess and cricket." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/about-mobile.svg?v=1"><img src="./assets/about.svg?v=2" width="100%" alt="What I build: backend and distributed systems, applied AI, engineering fundamentals. Outside coding: chess and cricket." /></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg?v=1"><img src="./assets/stack.svg?v=1" width="100%" alt="Tech stack across languages, frontend, backend, data, AI, DevOps and testing. Full list below." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/stack-mobile.svg?v=1"><img src="./assets/stack.svg?v=1" width="100%" alt="Tech stack across languages, frontend, backend, data, AI, DevOps and testing. Full list below." /></picture>
 
 </div>
 
@@ -57,7 +57,7 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
 
 <div align="center">
 
-<a href="https://github.com/nitin-code6/codearena"><picture><source media="(max-width: 600px)" srcset="./assets/project-codearena-mobile.svg?v=1"><img src="./assets/project-codearena.svg?v=1" width="100%" alt="CodeArena: online judge and developer social platform. Latency 4,748 ms to 176 ms, throughput 0.2 to 56.4 req/s" /></picture></a>
+<a href="https://github.com/nitin-code6/codearena"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/project-codearena-mobile.svg?v=1"><img src="./assets/project-codearena.svg?v=1" width="100%" alt="CodeArena: online judge and developer social platform. Latency 4,748 ms to 176 ms, throughput 0.2 to 56.4 req/s" /></picture></a>
 
 <a href="https://github.com/nitin-code6/AutoApply"><img src="./assets/project-autoapply.svg?v=1" width="400" alt="AutoApply: AI job search, Easy Apply and recruiter outreach with reply tracking" /></a>
 <a href="https://github.com/nitin-code6/CiteFlow"><img src="./assets/project-citeflow.svg?v=1" width="400" alt="CiteFlow: Multi-tenant hybrid RAG that audits its own citations" /></a>
