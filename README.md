@@ -11,7 +11,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=3"><img src="./assets/dashboard.svg?v=3" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved" /></picture>
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hobbies-mobile.svg?v=1"><img src="./assets/hobbies.svg?v=1" width="100%" alt="Off the keyboard: a cutaway house at night. Badminton on the roof, a movie with popcorn, a crime novel, lifting in the gym, chess against a robot, cricket in the garden, and learning to swim in the pool." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hobbies-mobile.svg?v=2"><img src="./assets/hobbies.svg?v=2" width="100%" alt="Off the keyboard, starring a cartoon of Nitin: cricket, chess against a robot, gym, badminton, learning to swim, movies with popcorn, and crime books." /></picture>
 
 </div>
 
