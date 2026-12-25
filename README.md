@@ -1,39 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1c3f,50:1e3a6e,100:2b5797&height=190&section=header&text=Nitin%20Kumar&fontSize=48&fontColor=eaf2fb&animation=fadeIn&fontAlignY=36" width="100%" alt="Nitin Kumar" />
+<img src="./assets/hero.svg?v=1" width="100%" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build backend-heavy products and AI systems that keep working when things fail." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1500&color=5B9BD5&center=true&vCenter=true&width=600&height=45&lines=Backend+Engineer;AI+Engineer;Full-Stack+Developer;Building+systems+that+handle+failure" alt="Backend Engineer, AI Engineer, Full-Stack Developer" />
+<a href="https://nitincode.vercel.app/"><img src="./assets/link-portfolio.svg?v=1" width="49%" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/nitbit07"><img src="./assets/link-linkedin.svg?v=1" width="49%" alt="LinkedIn" /></a>
+<a href="mailto:nitbit710@gmail.com"><img src="./assets/link-email.svg?v=1" width="49%" alt="Email" /></a>
+<a href="https://x.com/Nitin_5432"><img src="./assets/link-x.svg?v=1" width="49%" alt="X" /></a>
 
-**I build backend-heavy products and AI systems that keep working when things fail.**
+<img src="./assets/dashboard.svg?v=1" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved" />
 
-MERN &nbsp;|&nbsp; Python and FastAPI &nbsp;|&nbsp; RAG and LLM Systems &nbsp;|&nbsp; Distributed Backend Design &nbsp;|&nbsp; C++ and DSA
+<img src="./assets/about.svg?v=1" width="100%" alt="What I build: backend and distributed systems, applied AI, engineering fundamentals. Outside coding: chess and cricket." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2b5797?style=for-the-badge)](https://nitincode.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3a6ea5?style=for-the-badge)](https://linkedin.com/in/nitbit07)
-[![Email](https://img.shields.io/badge/Email-5288bd?style=for-the-badge)](mailto:nitbit710@gmail.com)
-[![X](https://img.shields.io/badge/X-1e3a6e?style=for-the-badge)](https://x.com/Nitin_5432)
+<img src="./assets/stack.svg?v=1" width="100%" alt="Tech stack across languages, frontend, backend, data, AI, DevOps and testing. Full list below." />
 
 </div>
-
----
-
-## At a Glance
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>282x</h2>API ingestion throughput gain after moving to an async queue (CodeArena)</td>
-    <td align="center" width="25%"><h2>108+</h2>Automated tests across SupportDesk and ReelFinder AI alone</td>
-    <td align="center" width="25%"><h2>4</h2>Live deployed applications you can open and try</td>
-    <td align="center" width="25%"><h2>700+</h2>Data structures and algorithms problems solved</td>
-  </tr>
-</table>
 
 > [!NOTE]
 > **Open to full-stack and applied AI roles.** I am strongest where backend engineering meets AI: reliable pipelines, queues and events, LLM fallbacks, and measurable performance work.
 
 ---
 
-## What I Bring
+<details>
+<summary><h3>What I bring, in detail</h3></summary>
 
 <table>
   <tr>
@@ -60,6 +48,8 @@ C++, data structures and algorithms, OOP, SOLID, and design patterns. Documentat
   </td>
   </tr>
 </table>
+
+</details>
 
 ---
 
@@ -238,7 +228,8 @@ Detailed case studies below. Expand any project for the problem, approach, and e
 
 ---
 
-## Tech Stack
+<details>
+<summary><h3>Full tech stack</h3></summary>
 
 **Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
@@ -251,6 +242,8 @@ Detailed case studies below. Expand any project for the problem, approach, and e
 **AI** &nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
 
 **DevOps and testing** &nbsp; ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=black)
+
+</details>
 
 ---
 
@@ -268,6 +261,10 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
 ## ⚡ Activity & Contribution Arcade
 
 <div align="center">
+
+<img src="./profile-3d-contrib/profile-night-view.svg?v=1" alt="3D contribution city" width="100%" />
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/output/github-contribution-grid-snake-dark.svg">
@@ -298,10 +295,9 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
 
 Open to opportunities and collaborations in full-stack development and applied AI.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2b5797?style=for-the-badge)](https://nitincode.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3a6ea5?style=for-the-badge)](https://linkedin.com/in/nitbit07)
-[![Email](https://img.shields.io/badge/Email-5288bd?style=for-the-badge)](mailto:nitbit710@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1c3f,50:1e3a6e,100:2b5797&height=110&section=footer" width="100%" alt="" />
+<a href="https://nitincode.vercel.app/"><img src="./assets/link-portfolio.svg?v=1" width="49%" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/nitbit07"><img src="./assets/link-linkedin.svg?v=1" width="49%" alt="LinkedIn" /></a>
+<a href="mailto:nitbit710@gmail.com"><img src="./assets/link-email.svg?v=1" width="49%" alt="Email" /></a>
+<a href="https://x.com/Nitin_5432"><img src="./assets/link-x.svg?v=1" width="49%" alt="X" /></a>
 
 </div>
