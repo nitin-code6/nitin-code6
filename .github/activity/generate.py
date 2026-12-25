@@ -48,21 +48,10 @@ def fetch(login):
                 day = dt.date.fromisoformat(d["date"])
                 if day.year == year and day <= today:
                     days[day] = d["contributionCount"]
-    langs, repos, after = {}, 0, None
-    while True:
-        page = query(
-            """query($u:String!,$c:String){user(login:$u){repositories(first:100,after:$c,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){
-            totalCount pageInfo{hasNextPage endCursor} nodes{languages(first:20){edges{size node{name color}}}}}}}""",
-            u=login, c=after,
-        )["repositories"]
-        repos = page["totalCount"]
-        for n in page["nodes"]:
-            for e in n["languages"]["edges"]:
-                k = e["node"]["name"]
-                langs[k] = (langs.get(k, (0, 0))[0] + e["size"], e["node"]["color"] or MUTED)
-        if not page["pageInfo"]["hasNextPage"]:
-            return days, langs, repos, today
-        after = page["pageInfo"]["endCursor"]
+    repos = query(
+        "query($u:String!){user(login:$u){repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){totalCount}}}", u=login
+    )["repositories"]["totalCount"]
+    return days, repos, today
 
 
 def sample():
@@ -70,9 +59,7 @@ def sample():
     today = dt.date.today()
     days = {today - dt.timedelta(i): max(0, int(random.gauss(5 - i / 90, 3))) for i in range(500)}
     days[today - dt.timedelta(30)] = 48
-    langs = {"JavaScript": (580, "#f1e05a"), "Python": (220, "#3572A5"), "TypeScript": (170, "#3178c6"),
-             "C++": (60, "#f34b7d"), "CSS": (40, "#663399"), "HTML": (20, "#e34c26")}
-    return days, langs, 31, today
+    return days, 31, today
 
 
 # ---------- drawing
@@ -210,20 +197,6 @@ def streak_card(days, today):
                  f"@keyframes ring{{from{{stroke-dasharray:0 {L:.1f}}}}}.ring{{animation:ring 1.4s cubic-bezier(.2,.8,.2,1) both}}\n")
 
 
-def rhythm_card(days, year):
-    names = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-    sums = [sum(days[d] for d in year if d.weekday() == i) for i in range(7)]
-    top, peak = sums.index(max(sums)), max(sums) or 1
-    b = heading("Weekly rhythm", CYAN)
-    for i, n in enumerate(sums):
-        x, z = 28 + i * 63, max(3, 112 * n / peak)
-        b += (f'<rect class="rise" style="animation-delay:{i * .08:.2f}s" x="{x}" y="{198 - z:.1f}" width="50" height="{z:.1f}" rx="7" fill="{CYAN if i == top else "#2b5566"}"/>'
-              + text(x + 25, 190 - z, n, 15, TEXT if i == top else MUTED, weight=700, anchor="middle")
-              + text(x + 25, 220, names[i], 14.5, TEXT if i == top else MUTED, "M", anchor="middle"))
-    b += text(466, 42, "contributions by weekday", 14.5, MUTED, anchor="end")
-    return frame(490, 258, "Contributions by weekday, past year: " + ", ".join(f"{a} {n}" for a, n in zip(names, sums)), b)
-
-
 def growth_card(days, year):
     months = {}
     for d in year:
@@ -251,31 +224,8 @@ def growth_card(days, year):
                  "@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}.draw{animation:draw 2s ease-out both}\n")
 
 
-def language_card(langs):
-    total = sum(s for s, _ in langs.values()) or 1
-    order = sorted(langs.items(), key=lambda kv: -kv[1][0])
-    rows = [(k, s / total, c) for k, (s, c) in order[:5]]
-    rest = 1 - sum(r[1] for r in rows)
-    if rest > .001:
-        rows.append(("Other", rest, "#5b6188"))
-    b = heading("What the code is made of", GREEN)
-    x, W = 24.0, 442
-    b += '<clipPath id="bar"><rect x="24" y="68" width="442" height="22" rx="11"/></clipPath><g clip-path="url(#bar)"><g class="wide">'
-    for name, share, c in rows:
-        b += f'<rect x="{x:.1f}" y="68" width="{max(0, share * W - 2):.1f}" height="22" fill="{c}"/>'
-        x += share * W
-    b += "</g></g>"
-    for i, (name, share, c) in enumerate(rows):
-        cx, cy = 24 + (i % 2) * 230, 126 + (i // 2) * 34
-        pct = f"{share * 100:.0f}%" if share >= .01 else "<1%"
-        b += (f'<rect x="{cx}" y="{cy - 12}" width="14" height="14" rx="4" fill="{c}"/>' + text(cx + 24, cy, name, 16.5)
-              + text(cx + 206, cy, pct, 16, SOFT, weight=700, anchor="end"))
-    b += text(24, 236, "share of code size, public repos", 14.5, MUTED)
-    return frame(490, 258, "Languages by code size: " + ", ".join(f"{n} {s * 100:.0f}%" for n, s, _ in rows), b)
-
-
 def main():
-    days, langs, repos, today = sample() if "--sample" in sys.argv else fetch(os.environ["USERNAME"])
+    days, repos, today = sample() if "--sample" in sys.argv else fetch(os.environ["USERNAME"])
     year = [d for d in sorted(days) if d > today - dt.timedelta(365)]
     total = sum(days[d] for d in year)
     active = sum(1 for d in year if days[d])
@@ -284,9 +234,7 @@ def main():
         "city": city(days, today, 53, 1000, 452, 84, 146, (15.6, 3.2), (-7.5, 7), 105, total, chips),
         "city-mobile": city(days, today, 22, 490, 430, 74, 210, (16.6, 3.4), (-7.5, 7), 90, total, chips),
         "streak": streak_card(days, today),
-        "rhythm": rhythm_card(days, year),
         "growth": growth_card(days, year),
-        "languages": language_card(langs),
     }
     os.makedirs(OUT, exist_ok=True)
     for name, svg in files.items():
