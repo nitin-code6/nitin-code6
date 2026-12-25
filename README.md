@@ -309,7 +309,7 @@ How six of these work under the hood. Each starts in plain words, then goes into
 
 ## Let's Connect
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/connect-mobile.svg?v=3"><img src="./assets/connect.svg?v=3" width="100%" alt="Let's build something that holds up. Open to opportunities and collaborations in full-stack development and applied AI." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/connect-mobile.svg?v=4"><img src="./assets/connect.svg?v=4" width="100%" alt="A cartoon of Nitin smiling and waving: Hi! Let's talk. Let's build something that holds up. Open to opportunities and collaborations in full-stack development and applied AI." /></picture>
 
 <a href="mailto:nitbit710@gmail.com?subject=Hello%20Nitin"><img src="./assets/connect-email.svg?v=3" width="400" alt="Send me an email: nitbit710@gmail.com" /></a>
 <a href="https://linkedin.com/in/nitbit07"><img src="./assets/connect-linkedin.svg?v=3" width="400" alt="Talk about a role on LinkedIn" /></a>
