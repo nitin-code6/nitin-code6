@@ -154,7 +154,7 @@ How six of these work under the hood. Open one for the problem, the approach and
 
 </div>
 
-**Built with** `Python` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Docker` · `pytest`
+**Built with** `Python` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Docker` · `pytest` · `Gemini API` · `Groq`
 
 **Problem.** In a case-study dataset of 1,444 tickets, one third were escalated to engineering and about 36% of those bounced back for configuration errors or missing information. Bounced tickets took roughly 7x longer to resolve, and customer satisfaction fell from 4.01 to 2.43 out of 5.
 
@@ -265,7 +265,7 @@ How six of these work under the hood. Open one for the problem, the approach and
 
 </div>
 
-**Built with** `React` · `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini API` · `Docker`
+**Built with** `React` · `Node.js` · `Express` · `Python` · `FastAPI` · `PostgreSQL` · `pgvector` · `Gemini API` · `Docker`
 
 **Approach.** PDFs are chunked (500 characters, 50 overlap), embedded, and stored in PostgreSQL with pgvector. An LLM router decides whether a query needs retrieval, a tool call, or a direct answer, and retrieved chunks ground the Gemini response.
 
@@ -299,22 +299,20 @@ How six of these work under the hood. Open one for the problem, the approach and
 
 <img src="./assets/divider.svg?v=1" width="100%" alt="" />
 
-<details>
-<summary><h3>Full tech stack</h3></summary>
+## Tech Stack
 
-**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<div align="center">
 
-**Frontend** &nbsp; ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<img src="./assets/tech-languages.svg?v=1" width="400" alt="Languages: Python, TypeScript, JavaScript, C++, C, SQL" />
+<img src="./assets/tech-frontend.svg?v=1" width="400" alt="Frontend: React, Next.js, Redux, Tailwind CSS, Vite" />
+<img src="./assets/tech-backend.svg?v=1" width="400" alt="Backend: Node.js, Express, FastAPI, Socket.IO, GraphQL" />
+<img src="./assets/tech-data.svg?v=1" width="400" alt="Data and messaging: MongoDB, PostgreSQL, Redis, Kafka, pgvector, MySQL, SQLite" />
+<img src="./assets/tech-ai.svg?v=1" width="400" alt="AI: PyTorch, Gemini API, Groq, RAG, MCP" />
+<img src="./assets/tech-devops.svg?v=1" width="400" alt="DevOps and testing: Docker, pytest, Playwright, GitHub Actions, Jest, Render, Vercel, Netlify" />
 
-**Backend** &nbsp; ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/tech-usage-mobile.svg?v=1"><img src="./assets/tech-usage.svg?v=1" width="100%" alt="Which case studies use which tools: React in 6 of 6; Express in 4 of 6; Gemini API in 4 of 6; Python in 4 of 6; FastAPI in 4 of 6; Docker in 4 of 6; Node.js in 3 of 6; MongoDB in 3 of 6; PostgreSQL in 3 of 6; Vite in 3 of 6; Tailwind CSS in 3 of 6; Redis in 2 of 6; SQLAlchemy in 2 of 6; TypeScript in 2 of 6; Groq in 2 of 6" /></picture>
 
-**Data and messaging** &nbsp; ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**AI** &nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
-
-**DevOps and testing** &nbsp; ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=black)
-
-</details>
+</div>
 
 <img src="./assets/divider.svg?v=1" width="100%" alt="" />
 
