@@ -7,7 +7,7 @@
 <a href="mailto:nitbit710@gmail.com"><img src="./assets/link-email.svg?v=3" width="400" alt="Email" /></a>
 <a href="https://x.com/Nitin_5432"><img src="./assets/link-x.svg?v=3" width="400" alt="X" /></a>
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/about-mobile.svg?v=4"><img src="./assets/about.svg?v=4" width="100%" alt="What I do: the engine behind apps, AI that is checked by clear rules, and systems that stay up when one part breaks. Outside coding: cricket, chess, gym, learning new sports, movies and reading crime books." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/about-mobile.svg?v=4"><img src="./assets/about.svg?v=4" width="100%" alt="What I do: the engine behind apps, AI that is checked by clear rules, and systems that stay up when one part breaks. Outside coding: cricket, chess, gym, swimming, movies and reading crime books." /></picture>
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=3"><img src="./assets/dashboard.svg?v=3" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved" /></picture>
 
