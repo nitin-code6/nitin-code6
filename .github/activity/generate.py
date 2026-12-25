@@ -189,22 +189,23 @@ def streaks(days, today):
 
 def streak_card(days, today):
     now, longest = streaks(days, today)
-    share = now / len(longest) if longest else 0
+    best = len(longest)
     R, L = 62, 2 * math.pi * 62
+    unit = lambda n: "day" if n == 1 else "days"
     b = heading("Streak", PINK)
     b += f'<circle cx="108" cy="146" r="{R}" fill="none" stroke="#262a3d" stroke-width="11"/>'
-    if share:
-        b += (f'<circle class="ring" cx="108" cy="146" r="{R}" fill="none" stroke="url(#au)" stroke-width="11" stroke-linecap="round" '
-              f'stroke-dasharray="{L * share:.1f} {L:.1f}" transform="rotate(-90 108 146)"/>')
+    b += (f'<circle class="ring" cx="108" cy="146" r="{R}" fill="none" stroke="url(#au)" stroke-width="11" '
+          f'stroke-dasharray="{L:.1f} {L:.1f}" transform="rotate(-90 108 146)"/>')
     b += (f'<path class="flame" d="M108 70c8 9 13 14 13 22a13 13 0 0 1-26 0c0-5 3-8 5-11 2 3 3 4 5 5 0-6 0-11 3-16z" fill="{PINK}" stroke="#0d0e16" stroke-width="4" paint-order="stroke"/>'
-          + text(108, 160, now, 42, weight=700, anchor="middle") + text(108, 181, "day" if now == 1 else "days", 14.5, MUTED, anchor="middle"))
-    b += text(204, 96, "current streak", 17, SOFT)
-    b += text(204, 120, "best run so far" if longest and now == len(longest) else "today still counts" if not days.get(today) else "still going", 14.5, MUTED)
-    b += '<path d="M204 138h262" stroke="#2c3047"/>'
-    b += text(204, 178, len(longest), 32, VIOLET, weight=700) + text(204 + 19 * len(str(len(longest))) + 12, 176, "days, longest streak", 16, SOFT)
+          + text(108, 160, best, 42, weight=700, anchor="middle") + text(108, 181, unit(best), 14.5, MUTED, anchor="middle"))
+    b += text(204, 100, "longest streak", 20, weight=700)
     if longest:
-        b += text(204, 204, f"{nice(longest[0])} to {nice(longest[-1])}", 14.5, MUTED)
-    return frame(490, 258, f"Current streak {now} days, longest streak {len(longest)} days", b,
+        b += text(204, 125, f"{nice(longest[0])} to {nice(longest[-1])}", 15, SOFT)
+    b += '<path d="M204 146h262" stroke="#2c3047"/>'
+    b += text(204, 186, now, 30, VIOLET, weight=700) + text(204 + 18 * len(str(now)) + 12, 184, f"{unit(now)}, current streak", 16, SOFT)
+    note = "this is the record, and counting" if now and now == best else "still going" if now else "the next commit starts a new one"
+    b += text(204, 211, note, 14.5, MUTED)
+    return frame(490, 258, f"Longest streak {best} days, current streak {now} days", b,
                  "@keyframes flame{50%{transform:scale(1.12,1.2)}}.flame{transform-box:fill-box;transform-origin:bottom;animation:flame 1.4s ease-in-out infinite}\n"
                  f"@keyframes ring{{from{{stroke-dasharray:0 {L:.1f}}}}}.ring{{animation:ring 1.4s cubic-bezier(.2,.8,.2,1) both}}\n")
 
