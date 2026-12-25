@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hero-mobile.svg?v=1"><img src="./assets/hero.svg?v=1" width="100%" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build backend-heavy products and AI systems that keep working when things fail." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hero-mobile.svg?v=2"><img src="./assets/hero.svg?v=2" width="100%" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build backend-heavy products and AI systems that keep working when things fail." /></picture>
 
 <a href="https://nitincode.vercel.app/"><img src="./assets/link-portfolio.svg?v=1" width="400" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/nitbit07"><img src="./assets/link-linkedin.svg?v=1" width="400" alt="LinkedIn" /></a>
@@ -360,11 +360,13 @@ Currently learning system design, MCP, agentic AI workflows, and CI/CD. Outside 
 
 ## Let's Connect
 
-Open to opportunities and collaborations in full-stack development and applied AI.
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/connect-mobile.svg?v=1"><img src="./assets/connect.svg?v=1" width="100%" alt="Let's build something that holds up. Open to opportunities and collaborations in full-stack development and applied AI." /></picture>
 
-<a href="https://nitincode.vercel.app/"><img src="./assets/link-portfolio.svg?v=1" width="400" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/nitbit07"><img src="./assets/link-linkedin.svg?v=1" width="400" alt="LinkedIn" /></a>
-<a href="mailto:nitbit710@gmail.com"><img src="./assets/link-email.svg?v=1" width="400" alt="Email" /></a>
-<a href="https://x.com/Nitin_5432"><img src="./assets/link-x.svg?v=1" width="400" alt="X" /></a>
+<a href="mailto:nitbit710@gmail.com?subject=Hello%20Nitin"><img src="./assets/connect-email.svg?v=1" width="400" alt="Send me an email: nitbit710@gmail.com" /></a>
+<a href="https://linkedin.com/in/nitbit07"><img src="./assets/connect-linkedin.svg?v=1" width="400" alt="Talk about a role on LinkedIn" /></a>
+<a href="https://nitincode.vercel.app/"><img src="./assets/connect-portfolio.svg?v=1" width="400" alt="See my work: nitincode.vercel.app" /></a>
+<a href="https://x.com/Nitin_5432"><img src="./assets/connect-x.svg?v=1" width="400" alt="Follow along on X: @Nitin_5432" /></a>
+
+<img src="./assets/footer.svg?v=1" width="100%" alt="Thanks for stopping by" />
 
 </div>
