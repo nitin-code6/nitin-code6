@@ -9,7 +9,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/about-mobile.svg?v=5"><img src="./assets/about.svg?v=5" width="100%" alt="What I do: the engine behind apps, AI that is checked by clear rules, and systems that stay up when one part breaks." /></picture>
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=3"><img src="./assets/dashboard.svg?v=3" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved" /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=4"><img src="./assets/dashboard.svg?v=4" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved. The ID badge has a QR code that opens nitincode.vercel.app" /></picture>
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hobbies-mobile.svg?v=7"><img src="./assets/hobbies.svg?v=7" width="100%" alt="Off the keyboard, starring a cartoon of Nitin: cricket, chess against a robot, gym, badminton, learning to swim, movies with popcorn, and crime books." /></picture>
 
