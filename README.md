@@ -73,8 +73,7 @@ The problem, the approach and the engineering behind six projects. Click a name 
 | Throughput | 0.2 req/s | **56.4 req/s** |
 | Request latency | 4,748 ms | **175.93 ms** |
 
-> [!NOTE]
-> This is an API ingestion improvement (about 282x). Code execution still takes seconds in the background. The repository documents its own limits, including in-memory SSE state and a single Kafka partition.
+> **Note:** this is an API ingestion improvement (about 282x). Code execution still takes seconds in the background. The repository documents its own limits, including in-memory SSE state and a single Kafka partition.
 
 </details>
 
