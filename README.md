@@ -230,19 +230,19 @@ The problem, the approach and the engineering behind six projects. Click a name 
 
 ## More projects
 
-| Project | What it does | Highlights |
-| :--- | :--- | :--- |
-| [Rentora](https://github.com/nitin-code6/rentora) ([live](https://rentora231.netlify.app/)) | Rent a home, book it and report repairs in one place | Bookings, live chat, repair tracking |
-| [EdgeMatch](https://github.com/nitin-code6/EdgeMatch-) | Anonymous chat that only the two people can read | End-to-end encryption, on-device ML |
-| [RxGuard](https://github.com/nitin-code6/RxGuard) | Spots medicines that should not be taken together | Rule-based checks, append-only history |
-| [CampusBaazar](https://github.com/nitin-code6/CampusBaazar) | Marketplace for students of the same college | Seller approval, Redis cache |
-| [TruckHub](https://github.com/nitin-code6/TruckHub) | Sends out trucks and follows them on the road | GPS tracking, routing |
-| [DevConnector](https://github.com/nitin-code6/devconnector) | Social network for developers | Profiles, posts, JWT auth |
-| [OS Visualizer](https://github.com/nitin-code6/OS-VISUALIZER) ([live](https://cpulab.vercel.app)) | Shows how a CPU schedules work | Round Robin, SJF, FCFS, Gantt charts |
-| [Dialysis Dashboard](https://github.com/nitin-code6/dialysis-session-dashboard) | Tracks patient dialysis sessions | Anomaly detection |
-| [AlgoCore](https://github.com/nitin-code6/AlgoCore) | Data structures and algorithms library | C++, interactive CLI |
-| [ParkingLotManager](https://github.com/nitin-code6/ParkingLotManager) | Parking lot low-level design | C++, polymorphic pricing |
-| [DocumentEditor](https://github.com/nitin-code6/DocumentEditor) | Editor built to practise design patterns | C++, SOLID |
+| Project | What it does |
+| :--- | :--- |
+| **[Rentora](https://github.com/nitin-code6/rentora)** ([live](https://rentora231.netlify.app/)) | Rent a home, book it and report repairs in one place<br/><sub>Bookings, live chat, repair tracking</sub> |
+| **[EdgeMatch](https://github.com/nitin-code6/EdgeMatch-)** | Anonymous chat that only the two people can read<br/><sub>End-to-end encryption, on-device ML</sub> |
+| **[RxGuard](https://github.com/nitin-code6/RxGuard)** | Spots medicines that should not be taken together<br/><sub>Rule-based checks, append-only history</sub> |
+| **[CampusBaazar](https://github.com/nitin-code6/CampusBaazar)** | Marketplace for students of the same college<br/><sub>Seller approval, Redis cache</sub> |
+| **[TruckHub](https://github.com/nitin-code6/TruckHub)** | Sends out trucks and follows them on the road<br/><sub>GPS tracking, routing</sub> |
+| **[DevConnector](https://github.com/nitin-code6/devconnector)** | Social network for developers<br/><sub>Profiles, posts, JWT auth</sub> |
+| **[OS Visualizer](https://github.com/nitin-code6/OS-VISUALIZER)** ([live](https://cpulab.vercel.app)) | Shows how a CPU schedules work<br/><sub>Round Robin, SJF, FCFS, Gantt charts</sub> |
+| **[Dialysis Dashboard](https://github.com/nitin-code6/dialysis-session-dashboard)** | Tracks patient dialysis sessions<br/><sub>Anomaly detection</sub> |
+| **[AlgoCore](https://github.com/nitin-code6/AlgoCore)** | Data structures and algorithms library<br/><sub>C++, interactive CLI</sub> |
+| **[ParkingLotManager](https://github.com/nitin-code6/ParkingLotManager)** | Parking lot low-level design<br/><sub>C++, polymorphic pricing</sub> |
+| **[DocumentEditor](https://github.com/nitin-code6/DocumentEditor)** | Editor built to practise design patterns<br/><sub>C++, SOLID</sub> |
 
 ## Skills
 
@@ -283,11 +283,10 @@ The problem, the approach and the engineering behind six projects. Click a name 
 <img src="./assets/activity/streak.svg?v=8" width="400" alt="Current and longest contribution streak" />
 <img src="./assets/activity/growth.svg?v=8" width="400" alt="Contributions month by month" />
 
+<br/>
 <sub>Redrawn every day from GitHub data.</sub>
 
 </div>
-
-## Off the keyboard
 
 <div align="center">
 
