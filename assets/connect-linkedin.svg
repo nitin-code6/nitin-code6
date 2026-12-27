@@ -3,10 +3,10 @@
 @keyframes pulse{50%{opacity:.5}}
 @keyframes enter{from{opacity:0;transform:translateY(46px) scale(.93)}to{opacity:1;transform:none}}.enter{transform-box:view-box;transform-origin:50% 100%;animation:enter .9s cubic-bezier(.16,.9,.25,1) both}
 .up{animation:up .8s cubic-bezier(.2,.8,.2,1) both}.pulse{animation:pulse 3s ease-in-out infinite}
-@keyframes nd{50%{transform:translateX(6px)}}.nd{animation:nd 1.6s ease-in-out infinite}
+@keyframes nd{50%{transform:translateX(6px)}}
 @keyframes blip{0%,100%{opacity:.72}50%{opacity:1}}.blip{animation:blip 4s ease-in-out infinite}
 @keyframes dash{to{stroke-dashoffset:-40}}.dash{animation:dash 3s linear infinite}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
-<linearGradient id="ln" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee" stop-opacity=".7"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".3"/><stop offset="1" stop-color="#f472b6" stop-opacity=".7"/></linearGradient>
-<linearGradient id="au" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="ln"><stop stop-color="#2f344d"/><stop offset="1" stop-color="#2f344d"/></linearGradient>
+<linearGradient id="au" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#6cc7dc"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".05"/></pattern><clipPath id="art"><rect x="16" y="16" width="458" height="112" rx="14"/></clipPath></defs><g class="enter"><rect x="0.75" y="0.75" width="488.5" height="102.5" rx="20" fill="#0d0e16"/><rect x="0.75" y="0.75" width="488.5" height="102.5" rx="20" fill="url(#dots)" stroke="url(#ln)" stroke-width="1.5"/><rect x="22" y="22" width="60" height="60" rx="16" fill="#5aa2f0" fill-opacity=".1" stroke="#5aa2f0" stroke-opacity=".4"/><rect x="35" y="35" width="34" height="34" rx="6.1" fill="#0a66c2"/><text x="52.0" y="60.16" font-family="D,sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle" >in</text><text x="102" y="48" font-family="D,sans-serif" font-size="21.5" font-weight="700" fill="#e8eaf6" text-anchor="start" >Talk about a role</text><text x="102" y="75" font-family="M,sans-serif" font-size="16" font-weight="500" fill="#9aa0bd" text-anchor="start" >in/nitbit07</text><g class="nd"><circle cx="446" cy="52" r="19" fill="#5aa2f0" fill-opacity=".12"/><path d="M437 52h18m-7-7l7 7-7 7" fill="none" stroke="#5aa2f0" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg>

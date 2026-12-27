@@ -1,75 +1,53 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hero-mobile.svg?v=3"><img src="./assets/hero.svg?v=3" width="100%" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build apps and AI that keep working, even when something goes wrong." /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hero-mobile.svg?v=8"><img src="./assets/hero.svg?v=8" width="804" alt="Nitin Kumar: Backend Engineer, AI Engineer, Full-Stack Developer. I build apps and AI that keep working, even when something goes wrong." /></picture>
 
-<a href="https://nitincode.vercel.app/"><img src="./assets/link-portfolio.svg?v=3" width="400" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/nitbit07"><img src="./assets/link-linkedin.svg?v=3" width="400" alt="LinkedIn" /></a>
-<a href="mailto:nitbit710@gmail.com"><img src="./assets/link-email.svg?v=3" width="400" alt="Email" /></a>
-<a href="https://x.com/Nitin_5432"><img src="./assets/link-x.svg?v=3" width="400" alt="X" /></a>
-
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/about-mobile.svg?v=5"><img src="./assets/about.svg?v=5" width="100%" alt="What I do: the engine behind apps, AI that is checked by clear rules, and systems that stay up when one part breaks." /></picture>
-
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=4"><img src="./assets/dashboard.svg?v=4" width="100%" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved. The ID badge has a QR code that opens nitincode.vercel.app" /></picture>
-
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hobbies-mobile.svg?v=7"><img src="./assets/hobbies.svg?v=7" width="100%" alt="Off the keyboard, starring a cartoon of Nitin: cricket, chess against a robot, gym, badminton, learning to swim, movies with popcorn, and crime books." /></picture>
+<a href="https://nitincode.vercel.app/"><img src="./assets/btn-portfolio.svg?v=1" width="172" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/nitbit07"><img src="./assets/btn-linkedin.svg?v=1" width="172" alt="LinkedIn" /></a>
+<a href="mailto:nitbit710@gmail.com?subject=Hello%20Nitin"><img src="./assets/btn-email.svg?v=1" width="172" alt="Email" /></a>
+<a href="https://x.com/Nitin_5432"><img src="./assets/btn-x.svg?v=1" width="172" alt="X" /></a>
 
 </div>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
-
-## Featured Projects
-
-Each card says what the project does for people. Click one to see its code.
+I am a backend and AI engineer. I build the server side of products, add AI that is checked by clear rules, and plan for the day something breaks. **I am open to full-stack and applied AI roles.**
 
 <div align="center">
 
-<a href="https://github.com/nitin-code6/codearena"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/project-codearena-mobile.svg?v=3"><img src="./assets/project-codearena.svg?v=3" width="100%" alt="CodeArena: online judge and developer social platform. Latency 4,748 ms to 176 ms, throughput 0.2 to 56.4 req/s" /></picture></a>
-
-<a href="https://github.com/nitin-code6/AutoApply"><img src="./assets/project-autoapply.svg?v=3" width="400" alt="AutoApply: AI job search, Easy Apply and recruiter outreach with reply tracking" /></a>
-<a href="https://github.com/nitin-code6/CiteFlow"><img src="./assets/project-citeflow.svg?v=3" width="400" alt="CiteFlow: Multi-tenant hybrid RAG that audits its own citations" /></a>
-<a href="https://github.com/nitin-code6/EdgeMatch-"><img src="./assets/project-edgematch.svg?v=3" width="400" alt="EdgeMatch: Anonymous, end-to-end encrypted chat and matching with on-device ML" /></a>
-<a href="https://github.com/nitin-code6/RxGuard"><img src="./assets/project-rxguard.svg?v=3" width="400" alt="RxGuard: Medication reconciliation and drug conflict auditing" /></a>
-<a href="https://github.com/nitin-code6/rentora"><img src="./assets/project-rentora.svg?v=3" width="400" alt="Rentora: Real-time property rental and maintenance ecosystem" /></a>
-<a href="https://github.com/nitin-code6/CampusBaazar"><img src="./assets/project-campusbaazar.svg?v=3" width="400" alt="CampusBaazar: Student marketplace that keeps each college separate" /></a>
-<a href="https://github.com/nitin-code6/TruckHub"><img src="./assets/project-truckhub.svg?v=3" width="400" alt="TruckHub: Smart freight dispatch and live fleet tracking" /></a>
-<a href="https://github.com/nitin-code6/SupportDesk"><img src="./assets/project-supportdesk.svg?v=3" width="400" alt="SupportDesk: Support triage and escalation with AI that fails over safely" /></a>
-<a href="https://github.com/nitin-code6/reelfinder-ai"><img src="./assets/project-reelfinder.svg?v=3" width="400" alt="ReelFinder AI: Finds and ranks promo clips in microdrama screenplays" /></a>
-<a href="https://github.com/nitin-code6/BatteryLife-AI"><img src="./assets/project-batterylife.svg?v=3" width="400" alt="BatteryLife AI: EV battery health and degradation modeling" /></a>
-<a href="https://github.com/nitin-code6/ferryflow"><img src="./assets/project-ferryflow.svg?v=3" width="400" alt="FerryFlow: Real-time ferry booking with atomic seat locking" /></a>
-<a href="https://github.com/nitin-code6/cognivault"><img src="./assets/project-cognivault.svg?v=3" width="400" alt="CogniVault: Question answering over PDFs with an LLM query router" /></a>
-
-**Try them live:** [Rentora](https://rentora231.netlify.app/) &nbsp;·&nbsp; [SupportDesk](https://supportdesk-frontend-ecgs.onrender.com/) &nbsp;·&nbsp; [ReelFinder AI](https://reelfinder-frontend.onrender.com/) &nbsp;·&nbsp; [FerryFlow](https://ferryflow.netlify.app/)
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/dashboard-mobile.svg?v=8"><img src="./assets/dashboard.svg?v=8" width="804" alt="282x API ingestion throughput gain (CodeArena), 108+ automated tests across SupportDesk and ReelFinder AI, 4 live applications, 700+ DSA problems solved. The ID badge has a QR code that opens nitincode.vercel.app" /></picture>
 
 </div>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
+## Featured projects
 
-## How I Work
+Click a card to see the code, or open a live demo: [SupportDesk](https://supportdesk-frontend-ecgs.onrender.com/) · [ReelFinder AI](https://reelfinder-frontend.onrender.com/) · [FerryFlow](https://ferryflow.netlify.app/)
 
 <div align="center">
 
-<img src="./assets/how-failure.svg?v=4" width="400" alt="Design for failure. Backup plans come first, so one broken part does not stop everything." />
-<img src="./assets/how-split.svg?v=3" width="400" alt="Let code do what code is good at. In AI features, models handle judgment and deterministic logic enforces constraints." />
-<img src="./assets/how-measure.svg?v=3" width="400" alt="Measure, then claim. I benchmark changes and document limitations next to results." />
-<img src="./assets/how-document.svg?v=3" width="400" alt="Document decisions. Projects ship with architecture notes, trade-offs, and test documentation." />
+<a href="https://github.com/nitin-code6/codearena"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/project-codearena-mobile.svg?v=8"><img src="./assets/project-codearena.svg?v=8" width="804" alt="CodeArena: online judge and developer social platform. Latency 4,748 ms to 176 ms, throughput 0.2 to 56.4 req/s" /></picture></a>
+
+<a href="https://github.com/nitin-code6/SupportDesk"><img src="./assets/project-supportdesk.svg?v=8" width="400" alt="SupportDesk: Support triage and escalation with AI that fails over safely" /></a>
+<a href="https://github.com/nitin-code6/reelfinder-ai"><img src="./assets/project-reelfinder.svg?v=8" width="400" alt="ReelFinder AI: Finds and ranks promo clips in microdrama screenplays" /></a>
+<a href="https://github.com/nitin-code6/ferryflow"><img src="./assets/project-ferryflow.svg?v=8" width="400" alt="FerryFlow: Real-time ferry booking with atomic seat locking" /></a>
+<a href="https://github.com/nitin-code6/BatteryLife-AI"><img src="./assets/project-batterylife.svg?v=8" width="400" alt="BatteryLife AI: EV battery health and degradation modeling" /></a>
+<a href="https://github.com/nitin-code6/AutoApply"><img src="./assets/project-autoapply.svg?v=8" width="400" alt="AutoApply: AI job search, Easy Apply and recruiter outreach with reply tracking" /></a>
+<a href="https://github.com/nitin-code6/CiteFlow"><img src="./assets/project-citeflow.svg?v=8" width="400" alt="CiteFlow: Multi-tenant hybrid RAG that audits its own citations" /></a>
 
 </div>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
+## Case studies
 
-## Case Studies
-
-How six of these work under the hood. Each starts in plain words, then goes into the engineering. Click a title to open it.
+The problem, the approach and the engineering behind six projects. Click a name to open it.
 
 <details>
-<summary><h3>CodeArena: asynchronous online judge and developer platform</h3></summary>
+<summary><b>CodeArena</b> &nbsp;Asynchronous online judge and developer platform</summary>
+<br/>
 
 **In plain words.** People send in code and the site runs it to check the answer. That used to make everyone wait. Now it says "got it" straight away and does the slow part in the background, like a restaurant taking your order before cooking it.
 
 <div align="center">
 
-<img src="./assets/case-codearena-1.svg?v=3" width="400" alt="CodeArena submission flow: validate, reply 202, queue, bounded workers, Judge0 with circuit breaker" />
-<img src="./assets/case-codearena-2.svg?v=3" width="400" alt="CodeArena event flow: Kafka to feed and notification consumers" />
+<img src="./assets/case-codearena-1.svg?v=8" width="400" alt="CodeArena submission flow: validate, reply 202, queue, bounded workers, Judge0 with circuit breaker" />
+<img src="./assets/case-codearena-2.svg?v=8" width="400" alt="CodeArena event flow: Kafka to feed and notification consumers" />
 
 **[View the code](https://github.com/nitin-code6/codearena)**
 
@@ -101,14 +79,15 @@ How six of these work under the hood. Each starts in plain words, then goes into
 </details>
 
 <details>
-<summary><h3>SupportDesk: support operations and diagnostic platform</h3></summary>
+<summary><b>SupportDesk</b> &nbsp;Support operations and diagnostic platform</summary>
+<br/>
 
 **In plain words.** When a customer has a problem, the first person to help often passes it on with details missing, and it bounces back. This tool makes sure everything needed is there first, and suggests what to do next.
 
 <div align="center">
 
-<img src="./assets/case-supportdesk-1.svg?v=3" width="400" alt="Ticket data: one third escalated, about 36% of those bounced, about 7x longer to resolve, satisfaction 4.01 to 2.43" />
-<img src="./assets/case-supportdesk-2.svg?v=3" width="400" alt="PII scrub, then Gemini, Groq and a rule engine, plus the Escalation Quality Gate" />
+<img src="./assets/case-supportdesk-1.svg?v=8" width="400" alt="Ticket data: one third escalated, about 36% of those bounced, about 7x longer to resolve, satisfaction 4.01 to 2.43" />
+<img src="./assets/case-supportdesk-2.svg?v=8" width="400" alt="PII scrub, then Gemini, Groq and a rule engine, plus the Escalation Quality Gate" />
 
 **[View the code](https://github.com/nitin-code6/SupportDesk)** &nbsp;·&nbsp; **[Open the live app](https://supportdesk-frontend-ecgs.onrender.com/)** &nbsp;·&nbsp; **[Read the API docs](https://supportdesk-backend-ypdr.onrender.com/docs)**
 
@@ -130,14 +109,15 @@ How six of these work under the hood. Each starts in plain words, then goes into
 </details>
 
 <details>
-<summary><h3>ReelFinder AI: promo discovery for microdrama screenplays</h3></summary>
+<summary><b>ReelFinder AI</b> &nbsp;Promo discovery for microdrama screenplays</summary>
+<br/>
 
 **In plain words.** Short clips sell a show, but someone has to watch every episode to find them. Here AI picks the most gripping moments, and strict rules make sure each clip is real and the right length.
 
 <div align="center">
 
-<img src="./assets/case-reelfinder-1.svg?v=3" width="400" alt="Screenplay parser and LLM chain judging stakes, curiosity gaps and tension" />
-<img src="./assets/case-reelfinder-2.svg?v=3" width="400" alt="Code-enforced limits, source timestamps, deduplication and a weighted score" />
+<img src="./assets/case-reelfinder-1.svg?v=8" width="400" alt="Screenplay parser and LLM chain judging stakes, curiosity gaps and tension" />
+<img src="./assets/case-reelfinder-2.svg?v=8" width="400" alt="Code-enforced limits, source timestamps, deduplication and a weighted score" />
 
 **[View the code](https://github.com/nitin-code6/reelfinder-ai)** &nbsp;·&nbsp; **[Open the live app](https://reelfinder-frontend.onrender.com/)** &nbsp;·&nbsp; **[Read the API docs](https://reelfinder-backend.onrender.com/docs)**
 
@@ -165,14 +145,15 @@ How six of these work under the hood. Each starts in plain words, then goes into
 </details>
 
 <details>
-<summary><h3>BatteryLife AI: EV battery health and degradation modeling</h3></summary>
+<summary><b>BatteryLife AI</b> &nbsp;EV battery health and degradation modeling</summary>
+<br/>
 
 **In plain words.** Batteries wear out slowly, and it is hard to see from outside. This learns the pattern of ageing from past test data, then estimates how healthy a battery is and flags the odd ones.
 
 <div align="center">
 
-<img src="./assets/case-batterylife-1.svg?v=3" width="400" alt="LSTM-VAE learning a latent space from NASA and CALCE data" />
-<img src="./assets/case-batterylife-2.svg?v=3" width="400" alt="Next.js, Express and FastAPI tiers" />
+<img src="./assets/case-batterylife-1.svg?v=8" width="400" alt="LSTM-VAE learning a latent space from NASA and CALCE data" />
+<img src="./assets/case-batterylife-2.svg?v=8" width="400" alt="Next.js, Express and FastAPI tiers" />
 
 **[View the code](https://github.com/nitin-code6/BatteryLife-AI)**
 
@@ -194,14 +175,15 @@ How six of these work under the hood. Each starts in plain words, then goes into
 </details>
 
 <details>
-<summary><h3>FerryFlow: real-time ferry operations and booking</h3></summary>
+<summary><b>FerryFlow</b> &nbsp;Real-time ferry operations and booking</summary>
+<br/>
 
 **In plain words.** If two people tap the same seat at the same moment, only one gets it, and the other is told right away. Nobody arrives at the dock to find their seat double-booked.
 
 <div align="center">
 
-<img src="./assets/case-ferryflow-1.svg?v=3" width="400" alt="Atomic MongoDB booking: one buyer confirmed, one rejected" />
-<img src="./assets/case-ferryflow-2.svg?v=3" width="400" alt="Token sessions and Razorpay signature checks" />
+<img src="./assets/case-ferryflow-1.svg?v=8" width="400" alt="Atomic MongoDB booking: one buyer confirmed, one rejected" />
+<img src="./assets/case-ferryflow-2.svg?v=8" width="400" alt="Token sessions and Razorpay signature checks" />
 
 **[View the code](https://github.com/nitin-code6/ferryflow)** &nbsp;·&nbsp; **[Open the live app](https://ferryflow.netlify.app/)**
 
@@ -220,14 +202,15 @@ How six of these work under the hood. Each starts in plain words, then goes into
 </details>
 
 <details>
-<summary><h3>CogniVault: document question answering</h3></summary>
+<summary><b>CogniVault</b> &nbsp;Document question answering</summary>
+<br/>
 
 **In plain words.** Upload your PDFs, ask a question in normal language, and get an answer based on what they say.
 
 <div align="center">
 
-<img src="./assets/case-cognivault-1.svg?v=3" width="400" alt="PDF chunking, embedding and pgvector storage" />
-<img src="./assets/case-cognivault-2.svg?v=3" width="400" alt="Guardrails and an LLM router choosing retrieval, tool call or direct answer" />
+<img src="./assets/case-cognivault-1.svg?v=8" width="400" alt="PDF chunking, embedding and pgvector storage" />
+<img src="./assets/case-cognivault-2.svg?v=8" width="400" alt="Guardrails and an LLM router choosing retrieval, tool call or direct answer" />
 
 **[View the code](https://github.com/nitin-code6/cognivault)**
 
@@ -245,77 +228,80 @@ How six of these work under the hood. Each starts in plain words, then goes into
 
 </details>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
+## More projects
 
-## More Projects
+| Project | What it does | Highlights |
+| :--- | :--- | :--- |
+| [Rentora](https://github.com/nitin-code6/rentora) ([live](https://rentora231.netlify.app/)) | Rent a home, book it and report repairs in one place | Bookings, live chat, repair tracking |
+| [EdgeMatch](https://github.com/nitin-code6/EdgeMatch-) | Anonymous chat that only the two people can read | End-to-end encryption, on-device ML |
+| [RxGuard](https://github.com/nitin-code6/RxGuard) | Spots medicines that should not be taken together | Rule-based checks, append-only history |
+| [CampusBaazar](https://github.com/nitin-code6/CampusBaazar) | Marketplace for students of the same college | Seller approval, Redis cache |
+| [TruckHub](https://github.com/nitin-code6/TruckHub) | Sends out trucks and follows them on the road | GPS tracking, routing |
+| [DevConnector](https://github.com/nitin-code6/devconnector) | Social network for developers | Profiles, posts, JWT auth |
+| [OS Visualizer](https://github.com/nitin-code6/OS-VISUALIZER) ([live](https://cpulab.vercel.app)) | Shows how a CPU schedules work | Round Robin, SJF, FCFS, Gantt charts |
+| [Dialysis Dashboard](https://github.com/nitin-code6/dialysis-session-dashboard) | Tracks patient dialysis sessions | Anomaly detection |
+| [AlgoCore](https://github.com/nitin-code6/AlgoCore) | Data structures and algorithms library | C++, interactive CLI |
+| [ParkingLotManager](https://github.com/nitin-code6/ParkingLotManager) | Parking lot low-level design | C++, polymorphic pricing |
+| [DocumentEditor](https://github.com/nitin-code6/DocumentEditor) | Editor built to practise design patterns | C++, SOLID |
 
-<div align="center">
+## Skills
 
-<a href="https://github.com/nitin-code6/devconnector"><img src="./assets/more-devconnector.svg?v=3" width="264" alt="DevConnector: Developer networking platform with profiles, posts, and JWT auth (complete)" /></a>
-<a href="https://github.com/nitin-code6/OS-VISUALIZER"><img src="./assets/more-os-visualizer.svg?v=3" width="264" alt="OS Visualizer: CPU scheduling simulator with Round Robin, SJF, FCFS, and live Gantt charts (complete)" /></a>
-<a href="https://github.com/nitin-code6/dialysis-session-dashboard"><img src="./assets/more-dialysis.svg?v=3" width="264" alt="Dialysis Session Dashboard: Patient session tracking with anomaly detection (complete)" /></a>
-<a href="https://github.com/nitin-code6/AlgoCore"><img src="./assets/more-algocore.svg?v=3" width="264" alt="AlgoCore: Modular C++ DSA library with an interactive CLI (complete)" /></a>
-<a href="https://github.com/nitin-code6/ParkingLotManager"><img src="./assets/more-parkinglot.svg?v=3" width="264" alt="ParkingLotManager: C++ low-level design with polymorphic pricing and slot management (complete)" /></a>
-<a href="https://github.com/nitin-code6/DocumentEditor"><img src="./assets/more-documenteditor.svg?v=3" width="264" alt="DocumentEditor: C++ editor built to practice SOLID and design patterns (complete)" /></a>
-
-**Try it live:** [OS Visualizer](https://cpulab.vercel.app)
-
-</div>
-
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
-
-## Tech Stack
-
-<div align="center">
-
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/stack-mobile.svg?v=3"><img src="./assets/stack.svg?v=3" width="100%" alt="A turning globe of my tools, with languages, frontend, backend, data, AI and DevOps explained in plain words" /></picture>
-
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/tech-usage-mobile.svg?v=3"><img src="./assets/tech-usage.svg?v=3" width="100%" alt="Which case studies use which tools: React in 6 of 6; Express in 4 of 6; Gemini API in 4 of 6; Python in 4 of 6; FastAPI in 4 of 6; Docker in 4 of 6; Node.js in 3 of 6; MongoDB in 3 of 6; PostgreSQL in 3 of 6; Vite in 3 of 6; Tailwind CSS in 3 of 6; Redis in 2 of 6; SQLAlchemy in 2 of 6; TypeScript in 2 of 6; Groq in 2 of 6" /></picture>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python, TypeScript, JavaScript, C++, C, SQL |
+| **Backend** | Node.js, Express, FastAPI, Socket.IO, GraphQL |
+| **Frontend** | React, Next.js, Redux, Tailwind CSS, Vite |
+| **Data and messaging** | PostgreSQL, MongoDB, Redis, Kafka, pgvector, MySQL, SQLite |
+| **AI** | PyTorch, Gemini API, Groq, RAG, MCP |
+| **DevOps and testing** | Docker, GitHub Actions, pytest, Playwright, Jest, Render, Vercel, Netlify |
 
 <details>
-<summary><b>See all 36 tools</b></summary>
-
+<summary><b>See which case studies use which tools</b></summary>
 <br/>
 
-<img src="./assets/tech-languages.svg?v=3" width="400" alt="Languages: Python, TypeScript, JavaScript, C++, C, SQL" />
-<img src="./assets/tech-frontend.svg?v=3" width="400" alt="Frontend: React, Next.js, Redux, Tailwind CSS, Vite" />
-<img src="./assets/tech-backend.svg?v=3" width="400" alt="Backend: Node.js, Express, FastAPI, Socket.IO, GraphQL" />
-<img src="./assets/tech-data.svg?v=3" width="400" alt="Data and messaging: MongoDB, PostgreSQL, Redis, Kafka, pgvector, MySQL, SQLite" />
-<img src="./assets/tech-ai.svg?v=3" width="400" alt="AI: PyTorch, Gemini API, Groq, RAG, MCP" />
-<img src="./assets/tech-devops.svg?v=3" width="400" alt="DevOps and testing: Docker, pytest, Playwright, GitHub Actions, Jest, Render, Vercel, Netlify" />
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/tech-usage-mobile.svg?v=8"><img src="./assets/tech-usage.svg?v=8" width="804" alt="Which case studies use which tools: React in 6 of 6; Express in 4 of 6; Gemini API in 4 of 6; Python in 4 of 6; FastAPI in 4 of 6; Docker in 4 of 6; Node.js in 3 of 6; MongoDB in 3 of 6; PostgreSQL in 3 of 6; Vite in 3 of 6; Tailwind CSS in 3 of 6; Redis in 2 of 6; SQLAlchemy in 2 of 6; TypeScript in 2 of 6; Groq in 2 of 6" /></picture>
+
+</div>
 
 </details>
 
-</div>
+## How I work
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
+- **Design for failure.** Backup plans come first, so one broken part does not stop everything.
+- **Let code do code's job.** In AI features, models handle judgment and fixed rules enforce the limits.
+- **Measure, then claim.** I benchmark changes and write the limits next to the results.
+- **Document decisions.** Projects ship with architecture notes and trade-offs.
 
 ## Activity
 
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/activity/city-mobile.svg"><img src="./assets/activity/city.svg" width="100%" alt="Contribution city: one building per day of the past year, taller when busier" /></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/activity/city-mobile.svg?v=8"><img src="./assets/activity/city.svg?v=8" width="804" alt="Contribution city: one building per day of the past year, taller when busier" /></picture>
 
-<img src="./assets/activity/streak.svg" width="400" alt="Current and longest contribution streak" />
-<img src="./assets/activity/growth.svg" width="400" alt="Contributions month by month" />
+<img src="./assets/activity/streak.svg?v=8" width="400" alt="Current and longest contribution streak" />
+<img src="./assets/activity/growth.svg?v=8" width="400" alt="Contributions month by month" />
 
-<sub>Redrawn every day from live GitHub data.</sub>
+<sub>Redrawn every day from GitHub data.</sub>
 
 </div>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" />
+## Off the keyboard
 
 <div align="center">
 
-## Let's Connect
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/hobbies-mobile.svg?v=8"><img src="./assets/hobbies.svg?v=8" width="804" alt="Off the keyboard, starring a cartoon of Nitin: cricket, chess against a robot, gym, badminton, learning to swim, movies with popcorn, and crime books." /></picture>
 
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/connect-mobile.svg?v=4"><img src="./assets/connect.svg?v=4" width="100%" alt="A cartoon of Nitin smiling and waving: Hi! Let's talk. Let's build something that holds up. Open to opportunities and collaborations in full-stack development and applied AI." /></picture>
+</div>
 
-<a href="mailto:nitbit710@gmail.com?subject=Hello%20Nitin"><img src="./assets/connect-email.svg?v=3" width="400" alt="Send me an email: nitbit710@gmail.com" /></a>
-<a href="https://linkedin.com/in/nitbit07"><img src="./assets/connect-linkedin.svg?v=3" width="400" alt="Talk about a role on LinkedIn" /></a>
-<a href="https://nitincode.vercel.app/"><img src="./assets/connect-portfolio.svg?v=3" width="400" alt="See my work: nitincode.vercel.app" /></a>
-<a href="https://x.com/Nitin_5432"><img src="./assets/connect-x.svg?v=3" width="400" alt="Follow along on X: @Nitin_5432" /></a>
+## Let's connect
 
-<img src="./assets/footer.svg?v=3" width="100%" alt="Thanks for stopping by" />
+<div align="center">
+
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/nitin-code6/nitin-code6/main/assets/connect-mobile.svg?v=8"><img src="./assets/connect.svg?v=8" width="804" alt="A cartoon of Nitin smiling and waving: Hi! Let's talk. Let's build something that holds up. Open to opportunities and collaborations in full-stack development and applied AI." /></picture>
+
+<a href="mailto:nitbit710@gmail.com?subject=Hello%20Nitin"><img src="./assets/connect-email.svg?v=8" width="400" alt="Send me an email: nitbit710@gmail.com" /></a>
+<a href="https://linkedin.com/in/nitbit07"><img src="./assets/connect-linkedin.svg?v=8" width="400" alt="Talk about a role on LinkedIn" /></a>
 
 </div>

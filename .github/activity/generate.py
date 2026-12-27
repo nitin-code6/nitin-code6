@@ -14,7 +14,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "..", "assets", "activity")
 FONTS = open(os.path.join(HERE, "fonts.css")).read()
-CYAN, VIOLET, PINK, GREEN = "#22d3ee", "#a78bfa", "#f472b6", "#4ade80"
+CYAN, VIOLET, PINK, GREEN = "#6cc7dc", "#a78bfa", "#c4b5fd", "#6fcf97"
 OUTLINE = 'stroke="#0d0e16" stroke-width="5" stroke-linejoin="round" paint-order="stroke"'
 TEXT, SOFT, MUTED = "#e8eaf6", "#c5c9e0", "#9aa0bd"
 
@@ -90,7 +90,7 @@ def frame(w, h, title, body, css=""):
 @keyframes rise{{from{{transform:scaleY(0)}}to{{transform:none}}}}.rise{{transform-box:fill-box;transform-origin:bottom;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}}
 @keyframes wide{{from{{transform:scaleX(0)}}to{{transform:none}}}}.wide{{transform-box:fill-box;transform-origin:left;animation:wide 1s cubic-bezier(.2,.8,.2,1) both}}
 {css}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style><defs>
-<linearGradient id="ln" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{CYAN}" stop-opacity=".7"/><stop offset=".5" stop-color="{VIOLET}" stop-opacity=".3"/><stop offset="1" stop-color="{PINK}" stop-opacity=".7"/></linearGradient>
+<linearGradient id="ln"><stop stop-color="#2f344d"/><stop offset="1" stop-color="#2f344d"/></linearGradient>
 <linearGradient id="au"><stop stop-color="{CYAN}"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="{PINK}"/></linearGradient>
 <linearGradient id="fall" x1="0" x2="0" y1="0" y2="1"><stop stop-color="{VIOLET}" stop-opacity=".55"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></linearGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".05"/></pattern></defs>
@@ -183,8 +183,7 @@ def streak_card(days, today):
     b += f'<circle cx="108" cy="146" r="{R}" fill="none" stroke="#262a3d" stroke-width="11"/>'
     b += (f'<circle class="ring" cx="108" cy="146" r="{R}" fill="none" stroke="url(#au)" stroke-width="11" '
           f'stroke-dasharray="{L:.1f} {L:.1f}" transform="rotate(-90 108 146)"/>')
-    b += (f'<path class="flame" d="M108 70c8 9 13 14 13 22a13 13 0 0 1-26 0c0-5 3-8 5-11 2 3 3 4 5 5 0-6 0-11 3-16z" fill="{PINK}" stroke="#0d0e16" stroke-width="4" paint-order="stroke"/>'
-          + text(108, 160, best, 42, weight=700, anchor="middle") + text(108, 181, unit(best), 14.5, MUTED, anchor="middle"))
+    b += (text(108, 160, best, 42, weight=700, anchor="middle") + text(108, 181, unit(best), 14.5, MUTED, anchor="middle"))
     b += text(204, 100, "longest streak", 20, weight=700)
     if longest:
         b += text(204, 125, f"{nice(longest[0])} to {nice(longest[-1])}", 15, SOFT)
@@ -193,7 +192,6 @@ def streak_card(days, today):
     note = "this is the record, and counting" if now and now == best else "still going" if now else "the next commit starts a new one"
     b += text(204, 211, note, 14.5, MUTED)
     return frame(490, 258, f"Longest streak {best} days, current streak {now} days", b,
-                 "@keyframes flame{50%{transform:scale(1.12,1.2)}}.flame{transform-box:fill-box;transform-origin:bottom;animation:flame 1.4s ease-in-out infinite}\n"
                  f"@keyframes ring{{from{{stroke-dasharray:0 {L:.1f}}}}}.ring{{animation:ring 1.4s cubic-bezier(.2,.8,.2,1) both}}\n")
 
 
